@@ -8,7 +8,7 @@ The model only gets to see a singular patch at a time; the loss is computed as `
 
 [1] https://arxiv.org/abs/1703.00395
 
-# Models
+## Models
 
  * `model_ae_conv_32x32x32_zero_pad_bin` - latent size is `32x32x32` bits/patch (i.e. compressed size: 240KB)
  * `model_ae_conv_16x8x8_zero_pad_bin` - latent size is `16x8x8` bits/patch (i.e. compressed size: 7.5KB)
