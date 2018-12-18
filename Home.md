@@ -10,5 +10,10 @@ so that they can be split into 60 128x128 patches.
 The model only gets to see a singular patch at a time; 
 the loss is computed as `MSELoss(orig_ij, out_ij)` (thus, there are 60 optimization steps per image).
 
+**TODO**
+* Training conditions 
+* Dataset size
+* Results replication
+
 [1] https://arxiv.org/abs/1703.00395
 
