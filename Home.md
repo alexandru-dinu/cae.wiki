@@ -5,7 +5,7 @@ The input consists of 720p images from the [YouTube-8M dataset](https://research
 The entire dataset that was used for training consists of 121,827 frames.
 
 The images are padded to 1280x768 (i.e. 24,24 height pad), so that they can be split into 60 128x128 patches.
-The model only gets to see a singular patch per forward pass (i.e. there are 60 forward passes and optimization steps for an image)
+The model only gets to see a singular patch per forward pass (i.e. there are 60 forward passes and optimization steps for an image).
 The loss is computed (per patch) as `MSELoss(orig_patch_ij, out_patch_ij)`, and we have an average loss per image.
 
 
