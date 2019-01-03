@@ -42,6 +42,8 @@ Output shapes and block descriptions can be found in the code.
                |------------------------^   |------------------^   |------------------^
 
 
+**Note**: Currently, smoothing (i.e. linear interpolation in `smoothing.py`) is used in order to account for the between-patches noisy areas due to padding (this still needs further investigation). 
+
 [1] https://arxiv.org/abs/1703.00395
 
 [2] http://arxiv.org/abs/1511.06085
