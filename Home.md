@@ -2,7 +2,7 @@ Welcome to the cae wiki!
 
 These models are inspired from [1].
 
-As input, we have raw 720p images from [YouTube-8M dataset](https://research.google.com/youtube8m/) (credit goes to [gsssrao](https://github.com/gsssrao/youtube-8m-videos-frames) for the downloader and frames generator scripts). 
+As input, we have raw 720p images from [YouTube-8M dataset](https://research.google.com/youtube8m/) (credit goes to [gsssrao](https://github.com/gsssrao/youtube-8m-videos-frames) for the downloader and frame generator scripts). 
 The dataset consists of 121,827 frames.
 
 The images are padded to 1280x768 (i.e. 24,24 height pad), 
