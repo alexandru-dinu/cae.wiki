@@ -6,10 +6,10 @@
 
 ***
 
-`cae_32x32x32_zero_pad_bin` trained on a smaller, random subset of YouTube dataset.
+`cae_32x32x32_zero_pad_bin` trained on a smaller, random subset of YouTube dataset (2286 frames).
 
 - `num_epochs: 5, batch_size: 1, learning_rate: 1e-05`
-- [dataset download](https://mega.nz/#!XU8EDCII!ZsCVLwobtZ8cWAOqRWr1qLAnn_NgVUvFhACs51EZiX8) - 2286 frames
+- [dataset download](https://mega.nz/#!XU8EDCII!ZsCVLwobtZ8cWAOqRWr1qLAnn_NgVUvFhACs51EZiX8)
 - [weights download](https://mega.nz/#!3Ak0EKyJ!6tDVan92-h8YffGlAHxYxy4ZJCzCFFqH8Hrq0wEBIr4)
 
 ## Results
