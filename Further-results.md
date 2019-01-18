@@ -1,4 +1,12 @@
-`cae_32x32x32_zero_pad_bin` trained on a smaller, random subset of YouTube dataset
+`cae_32x32x32_zero_pad_bin` trained on 121,827 randomly selected frames from YouTube dataset.
+
+- `num_epochs: 2, batch_size: 2, learning_rate 1e-05, save_weights_every: 500 (batches), show_out_every: 100 (batches)`
+- [output images download](https://mega.nz/#!3V0X1SKC!1BW00hSAHB5hm0EdMgTR4o3KnCccTNrxX8QXrTLhTfk)
+- [weights download](https://mega.nz/#!XIkzgaJR!dCJArtUR17503eIyb7SxT5CadER8VY3b8xEvDLxnctY)
+
+***
+
+`cae_32x32x32_zero_pad_bin` trained on a smaller, random subset of YouTube dataset.
 
 - `num_epochs: 5, batch_size: 1, learning_rate: 1e-05`
 - [dataset download](https://mega.nz/#!XU8EDCII!ZsCVLwobtZ8cWAOqRWr1qLAnn_NgVUvFhACs51EZiX8) - 2286 frames
