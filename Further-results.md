@@ -1,16 +1,16 @@
 `cae_32x32x32_zero_pad_bin` trained on 121,827 randomly selected frames from YouTube dataset.
 
 - `num_epochs: 2, batch_size: 2, learning_rate 1e-05, save_weights_every: 500 (batches), show_out_every: 100 (batches)`
-- [output images download](https://mega.nz/#!3V0X1SKC!1BW00hSAHB5hm0EdMgTR4o3KnCccTNrxX8QXrTLhTfk)
-- [weights download](https://mega.nz/#!XIkzgaJR!dCJArtUR17503eIyb7SxT5CadER8VY3b8xEvDLxnctY)
+- [output images download](https://drive.google.com/open?id=1LdYOr28sXDIWGvBk5IMlgXcMVNNZT-vB)
+- [weights download](https://drive.google.com/open?id=1Yq2OamxCqMPRj1blZT3aXUGQjjOB2X3Z)
 
 ***
 
 `cae_32x32x32_zero_pad_bin` trained on a smaller, random subset of YouTube dataset (2286 frames).
 
 - `num_epochs: 5, batch_size: 1, learning_rate: 1e-05`
-- [dataset download](https://mega.nz/#!XU8EDCII!ZsCVLwobtZ8cWAOqRWr1qLAnn_NgVUvFhACs51EZiX8)
-- [weights download](https://mega.nz/#!3Ak0EKyJ!6tDVan92-h8YffGlAHxYxy4ZJCzCFFqH8Hrq0wEBIr4)
+- [dataset download](https://drive.google.com/open?id=1fnXulG9gRlZsiRVk0Nw2vSCdjYNLc4I7)
+- [weights download](https://drive.google.com/open?id=1U9TuBkg5Ab7rtYsMbhWwLfEj_DPrmAel)
 
 ## Results
 
