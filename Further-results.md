@@ -1,16 +1,12 @@
-`cae_32x32x32_zero_pad_bin` trained on 121,827 randomly selected frames from YouTube dataset.
+- `cae_32x32x32_zero_pad_bin` trained on 121,827 randomly selected frames from YouTube dataset.
+    
+    - `num_epochs: 2, batch_size: 2, learning_rate 1e-05, save_weights_every: 500 (batches), show_out_every: 100 (batches)`
 
-- `num_epochs: 2, batch_size: 2, learning_rate 1e-05, save_weights_every: 500 (batches), show_out_every: 100 (batches)`
-- [output images download](https://drive.google.com/open?id=1LdYOr28sXDIWGvBk5IMlgXcMVNNZT-vB)
-- [weights download](https://drive.google.com/open?id=1Yq2OamxCqMPRj1blZT3aXUGQjjOB2X3Z)
+- `cae_32x32x32_zero_pad_bin` trained on a smaller, random subset of YouTube dataset (2286 frames).
+    
+    - `num_epochs: 5, batch_size: 1, learning_rate: 1e-05`
 
-***
-
-`cae_32x32x32_zero_pad_bin` trained on a smaller, random subset of YouTube dataset (2286 frames).
-
-- `num_epochs: 5, batch_size: 1, learning_rate: 1e-05`
-- [dataset download](https://drive.google.com/open?id=1fnXulG9gRlZsiRVk0Nw2vSCdjYNLc4I7)
-- [weights download](https://drive.google.com/open?id=1U9TuBkg5Ab7rtYsMbhWwLfEj_DPrmAel)
+_You can send me an e-mail if you wish to get the trained weights._
 
 ## Results
 
