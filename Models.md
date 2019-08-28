@@ -1,4 +1,4 @@
-* `cae_32x32x32_zero_pad_bin`
+* `cae_32x32x32_zero_pad_bin` (best performing model)
 ```python
 CAE(
   (e_conv_1): Sequential(
