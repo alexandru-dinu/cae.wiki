@@ -12,7 +12,7 @@ The loss is computed (per patch) as `MSELoss(orig_patch_ij, out_patch_ij)`, and 
 ### Models and architecture
 
 | Model | Patch latent size | Compressed size|
-| ------------- |:-------------:| -----:|
+| ------------- |:-------------:| :-----:|
 | `cae_16x8x8_zero_pad_bin`      | 16x8x8   | 7.5KB |
 | `cae_16x8x8_refl_pad_bin`      | 16x8x8   | 7.5KB |
 | `cae_16x16x16_zero_pad_bin`    | 16x16x16 | 30KB  |
