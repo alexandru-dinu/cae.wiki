@@ -11,13 +11,12 @@ The loss is computed (per patch) as `MSELoss(orig_patch_ij, out_patch_ij)`, and 
 
 ### Models and architecture
 
-| Model | Latent size | Compressed size|
+| Model | Patch latent size | Compressed size|
 | ------------- |:-------------:| -----:|
 | `cae_16x8x8_zero_pad_bin`      | 16x8x8   | 7.5KB |
 | `cae_16x8x8_refl_pad_bin`      | 16x8x8   | 7.5KB |
 | `cae_16x16x16_zero_pad_bin`    | 16x16x16 | 30KB  |
 | `cae_32x32x32_zero_pad_bin`    | 32x32x32 | 240KB |
-
 
 All models implement stochastic binarization [2], that is, the encoded representation is in binary format. 
 The number of bits per patch is given by the latent shape, and the compressed size will be `60 * bits_per_patch / 8 / 1024` KB.
