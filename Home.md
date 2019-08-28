@@ -21,6 +21,10 @@ The loss is computed (per patch) as `MSELoss(orig_patch_ij, out_patch_ij)`, and 
 All models implement stochastic binarization [2], that is, the encoded representation is in binary format. 
 The number of bits per patch is given by the patch latent size, and the compressed size will be `60 * bits_per_patch / 8 / 1024` KB.
 
+## Stochastic binarization
+
+![](https://i.imgur.com/0U22HBL.png)
+
 The benefits of stochastic binarization, as mentioned in [2], are:
 
 > (1) bit vectors are trivially serializable/deserializable for image transmission over the wire, 
