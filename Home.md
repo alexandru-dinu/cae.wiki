@@ -1,4 +1,4 @@
-The models are inspired from [1],[2]. They are just experiments I have tried and do not fully implement the architectures described in the aforementioned papers.
+The models are inspired from [1], [2]. They are just experiments I have tried and do not fully implement the architectures described in the aforementioned papers.
 
 ### Training
 The input consists of 720p images from the [YouTube-8M dataset](https://research.google.com/youtube8m/) (credit goes to [gsssrao](https://github.com/gsssrao/youtube-8m-videos-frames) for the downloader and frame generator scripts). 
