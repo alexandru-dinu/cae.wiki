@@ -49,6 +49,6 @@ Output shapes and block descriptions can be found in the code.
 
 
 ### References
-[1] https://arxiv.org/abs/1703.00395
+[1] [Lossy Image Compression with Compressive Autoencoders, Theis et al.](https://arxiv.org/abs/1703.00395)
 
-[2] http://arxiv.org/abs/1511.06085
+[2] [Variable Rate Image Compression with Recurrent Neural Networks, Toderici et al.](http://arxiv.org/abs/1511.06085)
