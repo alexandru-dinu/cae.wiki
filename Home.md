@@ -2,7 +2,10 @@ The models are inspired from [1], [2]. They are just experiments I have tried an
 
 ### Training
 The input consists of 720p images from the [YouTube-8M dataset](https://research.google.com/youtube8m/) (credit goes to [gsssrao](https://github.com/gsssrao/youtube-8m-videos-frames) for the downloader and frame generator scripts). 
-The entire dataset that was used for training consists of 121,827 frames.
+
+Two datasets were used for training:
+* 121,827 frames (download: [weights](https://drive.google.com/open?id=1GNaR5Ie41P-fd-l8AKNFYaviMc6KZSx_))
+* 2,286 frames (download: [dataset](https://drive.google.com/open?id=1wbwkpz38stSFMwgEKhoDCQCMiLLFVC4T) / [weights](https://drive.google.com/open?id=1SSek44svPAZClmOg8xX-DLDUxQdnK22A)) - **quickest way to start experimenting!**
 
 The images are padded to 1280x768 (i.e. 24,24 height pad), so that they can be split into 60 128x128 patches.
 The model only gets to see a singular patch per forward pass (i.e. there are 60 forward passes and optimization steps for an image).
