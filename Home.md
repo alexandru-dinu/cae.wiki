@@ -48,9 +48,6 @@ Output shapes and block descriptions can be found in the code.
                |------------------------^   |------------------^   |------------------^
 
 
-**Note**: Currently, smoothing (i.e. linear interpolation in `smoothing.py`) is used in order to account for the between-patches noisy areas due to padding (this still needs further investigation). 
-
-
 ### References
 - [1] [Lossy Image Compression with Compressive Autoencoders, Theis et al.](https://arxiv.org/abs/1703.00395)
 - [2] [Variable Rate Image Compression with Recurrent Neural Networks, Toderici et al.](http://arxiv.org/abs/1511.06085)
