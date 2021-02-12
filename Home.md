@@ -36,7 +36,7 @@ The benefits of stochastic binarization, as mentioned in [2], are:
 
 > (3) a binary bottleneck helps force the network to learn efficient representations compared to standard floating-point layers, which may have many redundant bit patterns that have no effect on the output.
 
-Since the best performing model is `cae_32x32x32_zero_pad_bin`, we only describe its (high-level) architecture.
+Since the best performing model is [`cae_32x32x32_zero_pad_bin`](https://github.com/alexandru-dinu/cae/blob/master/src/models/cae_32x32x32_zero_pad_bin.py), we only describe its (high-level) architecture.
 Output shapes and block descriptions can be found in the code.
 
     encoder:
