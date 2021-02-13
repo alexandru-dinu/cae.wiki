@@ -1,9 +1,6 @@
 - `cae_32x32x32_zero_pad_bin` trained on 121,827 randomly selected frames from YouTube dataset.
-    
     - `num_epochs: 2, batch_size: 2, learning_rate 1e-05, save_weights_every: 500 (batches), show_out_every: 100 (batches)`
-
 - `cae_32x32x32_zero_pad_bin` trained on a smaller, random subset of YouTube dataset (2286 frames).
-    
     - `num_epochs: 5, batch_size: 1, learning_rate: 1e-05`
 
 ## Results
