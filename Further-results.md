@@ -6,8 +6,6 @@
     
     - `num_epochs: 5, batch_size: 1, learning_rate: 1e-05`
 
-_You can send me an e-mail if you wish to get the trained weights._
-
 ## Results
 
 3k optimization steps @ epoch 1
